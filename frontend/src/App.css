@@ -1,0 +1,166 @@
+* {
+  box-sizing: border-box;
+}
+
+/* body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+} */
+
+
+
+/* -------- */
+
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: #1e1e1e;
+  color: white;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.navbar {
+  background: #252526;
+  padding: 10px 16px;
+  font-weight: bold;
+  color: #61dafb;
+  font-size: 18px;
+}
+
+.main-layout {
+  display: grid;
+  grid-template-columns: 1.2fr 2.5fr 2.5fr;
+  flex: 1;
+  overflow: hidden;
+}
+
+.sidebar {
+  background: #2d2d30;
+  border-right: 1px solid #3e3e42;
+  padding: 10px;
+  overflow-y: auto;
+}
+
+.editor-area {
+  background: #1e1e1e;
+  border-right: 1px solid #3e3e42;
+}
+
+.preview-area {
+  background: #fff;
+  color: black;
+  overflow: auto;
+}
+
+
+/* .navbar {
+  background: #20232a;
+  color: white;
+  padding: 12px 24px;
+  font-weight: 600;
+} */
+
+.app-container {
+  display: grid;
+  grid-template-columns: 1fr 2fr 2fr;
+  height: calc(100vh - 50px);
+}
+
+.file-explorer {
+  background: #f4f4f4;
+  padding: 12px;
+  border-right: 1px solid #ccc;
+  overflow-y: auto;
+}
+
+.file-explorer h4 {
+  margin: 0 0 10px;
+}
+
+.file-item {
+  cursor: pointer;
+  margin: 5px 0;
+  padding: 5px;
+}
+
+.file-item:hover {
+  background-color: #e6e6e6;
+  border-radius: 6px;
+}
+
+.code-editor, .live-preview {
+  padding: 12px;
+  overflow: auto;
+}
+
+.code-editor {
+  background: #ffffff;
+  border-right: 1px solid #ccc;
+}
+
+.live-preview {
+  background: #fafafa;
+}
+.add-file {
+  display: flex;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.add-file input {
+  flex: 1;
+  padding: 5px;
+}
+
+.add-file button {
+  background: #20232a;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  padding: 5px 10px;
+}
+
+.add-file button:hover {
+  background: #444;
+}
+
+
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 20px;
+  background: #20232a;
+  color: white;
+}
+
+.ide-layout {
+  display: grid;
+  grid-template-columns: 1fr 2fr 2fr;
+  height: 100%;
+  overflow: hidden;
+}
+
+.left-panel,
+.center-panel,
+.right-panel {
+  border-right: 1px solid #ddd;
+  padding: 10px;
+  overflow-y: auto;
+}
+
+.center-panel {
+  border-right: 1px solid #ccc;
+}
